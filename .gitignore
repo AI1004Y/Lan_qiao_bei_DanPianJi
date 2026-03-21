@@ -1,5 +1,7 @@
 *.txt
 *.uvproj
+*.uvopt
+*.29327
 *.log
 *.json
 *.LST
