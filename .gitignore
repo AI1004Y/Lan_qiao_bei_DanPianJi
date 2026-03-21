@@ -1,0 +1,13 @@
+
+*.uvproj
+*.log
+*.json
+*.LST
+*.Administrator
+*.A51
+Objects/
+Listings/
+.vscode/
+build/
+.eide/
+obj/
