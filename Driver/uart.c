@@ -24,11 +24,13 @@ void Uart_SendChar(unsigned char c)
   TI = 0;
 }
 
+// 重定义putchar函数，使printf函数能够通过串行口输出
 char putchar(char c)
 {
   Uart_SendChar(c);
   return c;
 }
+
 /*
 extern unsigned char ucUart_Dly;  	  // 串行口接收字符延时
 extern unsigned char pucUart_Buf[10];	// 串行口缓存
